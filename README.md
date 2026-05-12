@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Ideesh 👋
 
-<!--
-**ispautomations/ispautomations** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Automation developer focused on IoT, Linux infrastructure, AI workflows, and embedded systems.
 
-Here are some ideas to get you started:
+## Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* ESP32 & IoT automation
+* Home Assistant integrations
+* Linux server tooling
+* Docker deployments
+* AI-assisted automation
+* Self-hosted infrastructure
+
+## Current Work
+
+Building and publishing practical automation workflows, embedded system experiments, and infrastructure tooling for the open-source community.
+
+## Technologies
+
+* Python
+* Linux
+* Docker
+* MQTT
+* ESP32
+* Node-RED
+* Home Assistant
+
+## Goals
+
+Create practical open-source tools and documentation that help developers, makers, and self-hosting enthusiasts.
